@@ -1,0 +1,22 @@
+{
+  "name": "Bilon Dulal Portfolio",
+  "short_name": "Bilon Portfolio",
+  "description": "Personal portfolio website of Bilon Dulal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#061826",
+  "theme_color": "#0b2942",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
